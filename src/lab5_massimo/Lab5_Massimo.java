@@ -79,7 +79,7 @@ public class Lab5_Massimo extends Application {
             RadioButton selectedSize = (RadioButton) sizeGroup.getSelectedToggle();
 
             if (selectedBag == null || quantity == null || selectedSize == null) {
-                resultLabel.setText("️ Please select bag style, quantity, and size.");
+                resultLabel.setText("️Please select bag style, quantity, and size.");
             } else {
                 String bagText = quantity > 1 ? "Bags" : "Bag";
                 resultLabel.setText("You ordered " + quantity + " " + selectedSize.getText() + " " + selectedBag + " " + bagText + ".");
